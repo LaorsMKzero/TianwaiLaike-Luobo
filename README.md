@@ -4,6 +4,8 @@
 
 **Stranger from Beyond the Stars: Robo** · RimWorld 1.7 · Laors
 
+**[在 Steam 创意工坊订阅 / Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3765575870)**
+
 天菟是长着兔耳和晶角的仿生人。选择「天菟迁徙者」剧本，带领三名天菟在边缘世界安家。你需要为他们补充能源、更换机体部件，还能亲手改装武器。
 
 The Tiantu are bionic people with rabbit ears and crystalline antennae. Start with three settlers in the *Tiantu migration* scenario, keep their bodies powered, swap out mechanical parts and customize their weapons.
