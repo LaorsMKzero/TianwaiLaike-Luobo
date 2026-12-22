@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>TWLK.ConventionalGripFix</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../TWLK/TWLK.csproj" Private="false" />
+  </ItemGroup>
+</Project>

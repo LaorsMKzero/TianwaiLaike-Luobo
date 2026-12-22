@@ -1,0 +1,25 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <DefineConstants>$(DefineConstants);TWLK_SHIP</DefineConstants>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <TWLKPython Condition="'$(TWLKPython)' == ''">python</TWLKPython>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Lib.Harmony" Version="2.3.3" PrivateAssets="all" IncludeAssets="compile;build" />
+    <TWLKReference Include="Assembly-CSharp;UnityEngine;UnityEngine.CoreModule;UnityEngine.IMGUIModule;UnityEngine.TextRenderingModule;UnityEngine.ImageConversionModule" />
+    <Reference Include="@(TWLKReference)">
+      <HintPath>$(TWLKGameRefs)/%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="CheckLocalReferences" BeforeTargets="PrepareForBuild">
+    <Error Condition="'$(TWLKGameRefs)' == ''" Text="Set TWLKGameRefs to your game reference directory. See BUILDING.md." />
+    <Error Condition="!Exists('$(TWLKGameRefs)/%(TWLKReference.Identity).dll')" Text="Missing reference: $(TWLKGameRefs)/%(TWLKReference.Identity).dll" />
+    <Error Condition="'$(MSBuildProjectName)' == 'TWLK.FacialAnimation' And !Exists('$(TWLKFacialAnimation)')" Text="Set TWLKFacialAnimation to FacialAnimation.dll, or build TWLK.Core.slnf." />
+    <Error Condition="'$(MSBuildProjectName)' == 'TWLK.HARAnimate' And !Exists('$(TWLKHARAnimate)')" Text="Set TWLKHARAnimate to HARAnimate.dll, or build TWLK.Core.slnf." />
+  </Target>
+</Project>

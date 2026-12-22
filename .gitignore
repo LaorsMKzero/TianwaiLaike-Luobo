@@ -1,0 +1,27 @@
+# Only the README cover is included. Keep game assets and build outputs local.
+*
+!/cover.jpg
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/BUILDING.md
+!/Directory.Build.props
+!/TWLK.sln
+!/TWLK.Core.slnf
+!/Source/
+!/Source/TWLK*/
+!/Source/TWLK*/**/
+!/Source/TWLK*/**/*.cs
+!/Source/TWLK*/*.csproj
+!/Source/TWLK.HealthUI/card_icons.py
+!/Source/TWLK/ModularArt.tsv
+!/Source/TWLK.Skins15/Items.tsv
+!/Source/TWLK.Skins15/catalog.tsv
+**/[Bb]in/
+**/[Oo]bj/
+**/work/
+**/.vs/
+**/.backup/
+**/__pycache__/
+**/TWLK_RecursionProbe*.cs

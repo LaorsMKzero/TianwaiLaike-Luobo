@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>TWLK.HARAnimateCompat</RootNamespace>
+    <TargetFramework>net481</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../TWLK/TWLK.csproj" Private="false" />
+    <Reference Include="HARAnimate" HintPath="$(TWLKHARAnimate)" Private="false" />
+  </ItemGroup>
+</Project>

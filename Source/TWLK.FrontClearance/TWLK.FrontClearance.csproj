@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../TWLK/TWLK.csproj" Private="false" />
+    <ProjectReference Include="../TWLK_ConventionalGripFix/TWLK_ConventionalGripFix.csproj" Private="false" />
+  </ItemGroup>
+</Project>

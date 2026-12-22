@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../TWLK/TWLK.csproj" Private="false" />
+    <EmbeddedResource Include="../TWLK.Skins15/Items.tsv" LogicalName="items.tsv" />
+  </ItemGroup>
+</Project>

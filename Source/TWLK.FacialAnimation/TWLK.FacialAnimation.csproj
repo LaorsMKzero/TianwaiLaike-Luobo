@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>TWLK.FA</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../TWLK/TWLK.csproj" Private="false" />
+    <Reference Include="FacialAnimation" HintPath="$(TWLKFacialAnimation)" Private="false" />
+  </ItemGroup>
+</Project>

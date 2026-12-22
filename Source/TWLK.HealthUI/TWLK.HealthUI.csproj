@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <CardIconDir>$(BaseIntermediateOutputPath)$(Configuration)/$(TargetFramework)/icons</CardIconDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../TWLK/TWLK.csproj" Private="false" />
+    <EmbeddedResource Include="$(CardIconDir)/pulse.png" LogicalName="Projection.pulse.png" />
+    <EmbeddedResource Include="$(CardIconDir)/charge.png" LogicalName="Projection.charge.png" />
+    <EmbeddedResource Include="$(CardIconDir)/moduleGlyphs.png" LogicalName="Projection.moduleGlyphs.png" />
+  </ItemGroup>
+  <Target Name="GenerateCardIcons" BeforeTargets="PrepareForBuild"
+          Inputs="card_icons.py"
+          Outputs="$(CardIconDir)/pulse.png;$(CardIconDir)/charge.png;$(CardIconDir)/moduleGlyphs.png">
+    <Exec Command="&quot;$(TWLKPython)&quot; -B card_icons.py &quot;$(CardIconDir)&quot;" />
+  </Target>
+</Project>

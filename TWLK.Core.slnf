@@ -1,0 +1,21 @@
+{
+  "solution": {
+    "path": "TWLK.sln",
+    "projects": [
+      "Source\\TWLK.Catalog15\\TWLK.Catalog15.csproj",
+      "Source\\TWLK.FrontClearance\\TWLK.FrontClearance.csproj",
+      "Source\\TWLK.HealthUI\\TWLK.HealthUI.csproj",
+      "Source\\TWLK.LegAppearance\\TWLK.LegAppearance.csproj",
+      "Source\\TWLK.NivarianCacheCompat\\TWLK.NivarianCacheCompat.csproj",
+      "Source\\TWLK.Parasitism\\TWLK.Parasitism.csproj",
+      "Source\\TWLK.Skins15\\TWLK.Skins15.csproj",
+      "Source\\TWLK.SkinsPreview15\\TWLK.SkinsPreview15.csproj",
+      "Source\\TWLK.SpriteFit15\\TWLK.SpriteFit15.csproj",
+      "Source\\TWLK.SpriteOverlay08\\TWLK.SpriteOverlay08.csproj",
+      "Source\\TWLK.SpritePolish\\TWLK.SpritePolish.csproj",
+      "Source\\TWLK.Workbench\\TWLK.Workbench.csproj",
+      "Source\\TWLK\\TWLK.csproj",
+      "Source\\TWLK_ConventionalGripFix\\TWLK_ConventionalGripFix.csproj"
+    ]
+  }
+}
